@@ -1,4 +1,4 @@
-/* Nirmaan Academy - vanilla JS */
+/* Kaunteya classes - vanilla JS */
 (function () {
   "use strict";
   var $ = function (s, c) { return (c || document).querySelector(s); };
@@ -70,7 +70,7 @@
     e.preventDefault();
     var ph = f.phone.value.replace(/[\s+-]/g, "").replace(/^91/, "");
     if (!/^[6-9]\d{9}$/.test(ph)) { msg.textContent = "Please enter a valid 10-digit mobile number."; f.phone.focus(); return; }
-    var t = "Hello Nirmaan Academy, I want to book a free counselling session.\nName: " + f.name.value.trim() + "\nPhone: " + f.phone.value.trim() + "\nQualification: " + f.cls.value + "\nProgram: " + f.prog.value + (f.note.value.trim() ? "\nMessage: " + f.note.value.trim() : "");
+    var t = "Hello Kaunteya classes, I want to book a free counselling session.\nName: " + f.name.value.trim() + "\nPhone: " + f.phone.value.trim() + "\nQualification: " + f.cls.value + "\nProgram: " + f.prog.value + (f.note.value.trim() ? "\nMessage: " + f.note.value.trim() : "");
     msg.textContent = "Opening WhatsApp with your details. We will reply shortly.";
     window.open("https://wa.me/919928510110?text=" + encodeURIComponent(t), "_blank", "noopener"); f.reset();
   });

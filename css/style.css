@@ -1,5 +1,5 @@
 /* =====================================================================
-   Nirmaan Academy - professional theme
+   Kaunteya classes - professional theme
    Navy and blue on soft white, restrained gold accent.
 
    HOW THIS FILE IS ORGANISED
@@ -367,7 +367,7 @@ section[id] {
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--muted);
-  margin-top: 4px;
+ 
   white-space: nowrap;
 }
 
@@ -1974,7 +1974,7 @@ dialog.pd::backdrop {
   overflow: hidden;
   box-shadow: var(--sh-sm);
   position: relative;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 16 / 9;
   background: var(--navy);
 }
 .campus img {
